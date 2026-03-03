@@ -1,0 +1,45 @@
+{
+  "name": "pdfzus/pdf-zusammenfuegen-cli",
+  "description": "PHP library and CLI to merge PDF files in order for practical workflows.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://pdfzus.de/",
+  "keywords": [
+    "pdf",
+    "pdf zusammenfuegen",
+    "pdf merge",
+    "cli",
+    "document"
+  ],
+  "authors": [
+    {
+      "name": "pdfzus"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "ext-zlib": "*",
+    "ext-gd": "*",
+    "setasign/fpdf": "^1.8.6",
+    "setasign/fpdi": "^2.6"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Pdfzus\\PdfMerge\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Pdfzus\\PdfMerge\\Tests\\": "tests/"
+    }
+  },
+  "bin": [
+    "bin/pdfzus-merge"
+  ],
+  "scripts": {
+    "test": "phpunit --colors=always"
+  }
+}
